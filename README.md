@@ -1,6 +1,6 @@
 # Financial Statement Analyst
 
-**RD2 Task 6.** The [March mapper model card](docs/model_card.md) is attached to registry version 2. The [student exchange guide](docs/evidence/rd2/task-6.md) records what remains before submission.
+**RD2 Task 6.** The [peer-reviewed March card](docs/model_card.md) is attached to local MLflow version 2. The [review record](docs/evidence/rd2/task-6.md) covers the decision table, manual rejection, promotion checks and verification. The API still builds its own mapper. Connecting it to the champion alias and testing a switch through the API remain wider project work.
 
 **RD2 Task 5.** The March mapper triggered input reviews in Q3 and Q4. Only Q4 triggered an accuracy review. [Quarterly figure, tests and MLflow records](docs/evidence/rd2/task-5.md) · [Monitoring policy](docs/decisions/0015-quarterly-mapper-monitoring.md)
 
